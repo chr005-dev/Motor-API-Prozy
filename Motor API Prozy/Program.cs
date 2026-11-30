@@ -15,6 +15,12 @@ builder.Services.AddCors(options =>
     });
 });
 
+builder.Services.AddHttpClient("MotorApi", client =>
+{
+    client.BaseAddress = new Uri("https://v1.motorapi.dk/");
+    client.Timeout = TimeSpan.FromSeconds(10);
+});
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
