@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>Motor_API_Prozy</RootNamespace>
+    <UserSecretsId>9a918503-6a44-4950-a20a-28afb7a68361</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
