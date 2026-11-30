@@ -1,0 +1,6 @@
+@Motor_API_Prozy_HostAddress = http://localhost:5134
+
+GET {{Motor_API_Prozy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
